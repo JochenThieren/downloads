@@ -30,8 +30,9 @@ HOW IT WORKS (facts the code does not make obvious)
 - .gitattributes keeps yml/sh/json LF for the Linux runner; .gitignore keeps binaries out of the tree.
 
 OPEN - OWNER DECIDES
-- Is this public channel still wanted now that the site offers members-only downloads? First candidate was SportScoreboard
-  (now a members' download); BingoCaller (MIT) could route only its binary here.
+- Owner 2026-12-06: this public channel is NOT needed (the site offers members-only downloads). Nothing was deleted: the repo stays
+  as it is until the owner says archive/delete (GitHub repo is public; deleting it is the owner's own step). BingoCaller (MIT) could
+  still route only its binary here if ever wanted.
 
 NOT BUILT
 - Site fields Version / SizeBytes / Sha256 read from latest.json. Signing installers (Azure Trusted Signing, ~$10/month).
